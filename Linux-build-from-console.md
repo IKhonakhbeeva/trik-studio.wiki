@@ -6,7 +6,7 @@ Run it and get packages "Deskktop gcc 64-bit" and "Qt Script" (from any Qt versi
 ### Download necessary packages
 * `$ sudo apt-get install git libgl-dev libpulse-dev libusb-1.0-0-dev`
 ### Get source files
-* `$ git clone https://github.com/IKhonakhbeeva/trik-studio/ [<clone_dir>]`
+* `$ git clone https://github.com/trikset/trik-studio/ [<clone_dir>]`
 * `$ cd <clone_dir>`
 * `$ git submodule update --init --recursive`
 ### Install python
