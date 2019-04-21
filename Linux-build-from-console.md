@@ -17,5 +17,5 @@ If not - read the [pyenv manual](https://github.com/pyenv/pyenv/wiki#suggested-b
 * `$ mkdir <build_dir> && cd <build_dir>`
 * `$ <clone_dir>/buildScripts/with_pyenv <qt_bin_dir>/qmake <clone_dir>/studio.pro CONFIG+=release`  
 Where <qt_bin_dir> is something like `~/Qt/5.11.3/gcc_64/bin`
-* `$ <clone_dir>/buildScripts/with_pyenv make -j qmake_all`
-* `$ <clone_dir>/buildScripts/with_pyenv make -j all`
+* `$ <clone_dir>/buildScripts/with_pyenv make -j$(nproc) qmake_all`
+* `$ <clone_dir>/buildScripts/with_pyenv make -j$(nproc) all`
