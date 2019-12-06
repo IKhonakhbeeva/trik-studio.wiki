@@ -21,11 +21,9 @@
 
 ### Setup project:
 
- 1. Открываем проект trik-studio (`studio.pro`) в QtCreator, заходим Проекты -> Сборка(Projects -> Build), в разделе Окружение сборки(Build Environment) добавляем переменные среды:
-    1. `PYTHON_PATH` = `c:\path\to\python\`
-
-	Добавляем в конец к PATH путь к msys2:
-    2. `PATH` += `c:\path\msys64\mingw[64|32]\bin;c:\path\msys64\usr\bin`
+ 1. Открываем проект trik-studio (`studio.pro`) в QtCreator, заходим Проекты -> Сборка(Projects -> Build), в разделе Окружение сборки(Build Environment)
+    1.  Добавляем переменные среды: `PYTHON_PATH` = `c:\path\to\python\`
+    2. Добавляем в конец к PATH путь к msys2: `PATH` += `c:\path\msys64\mingw[64|32]\bin;c:\path\msys64\usr\bin`
 
  2. В этапах сборки в дополнительные параметры дописываем строку 
  `CONFIG += noPch`
